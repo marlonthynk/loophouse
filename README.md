@@ -34,4 +34,4 @@ Work runs in Linear's own cloud coding environment with the configured Codex age
 
 Data is local to the browser, can be cleared or evicted, and does not sync across devices. Use fictional data. The safety section is a demo, not a regulatory assessment.
 
-See [BUILD-PLAN.md](BUILD-PLAN.md) for the scope and [EXPERIMENT-JOURNAL.md](EXPERIMENT-JOURNAL.md) for the learning record.
+See [BUILD-PLAN.md](BUILD-PLAN.md) for the scope, [EXPERIMENT-JOURNAL.md](EXPERIMENT-JOURNAL.md) for the learning record, and [linear/automation-instructions.md](linear/automation-instructions.md) for a snapshot of the active Linear automation prompts.
